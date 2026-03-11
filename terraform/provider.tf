@@ -21,8 +21,11 @@ provider "aws" {
   skip_metadata_api_check     = true
   skip_requesting_account_id  = true
 
-  # Point endpoints to LocalStack service
+  # Point endpoints to LocalStack service and use path-style addressing
   endpoints {
     s3 = var.localstack_endpoint_url
   }
+
+  # Force S3 path style addressing (required for LocalStack)
+  s3_use_path_style = true
 }
