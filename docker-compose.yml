@@ -15,7 +15,7 @@ services:
       - AWS_SECRET_ACCESS_KEY=test
       - AWS_DEFAULT_REGION=us-east-1
       - DOCKER_HOST=unix:///var/run/docker.sock
-      - LOCALSTACK_PERSISTENCE=0
+      - LOCALSTACK_PERSISTENCE=1
       - SKIP_CLEANUP=1
     volumes:
       - localstack_data:/var/lib/localstack
