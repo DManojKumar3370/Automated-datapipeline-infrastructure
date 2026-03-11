@@ -1,0 +1,27 @@
+# Docker ignore file - exclude unnecessary files from Docker build context
+.git
+.gitignore
+.github
+.terraform
+.terraform.lock.hcl
+terraform.tfstate*
+*.pyc
+__pycache__
+.pytest_cache
+.venv
+venv
+*.egg-info
+dist
+build
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+.vscode
+.idea
+node_modules
+docker-compose.yml
+README.md
+sample_data
+*.md

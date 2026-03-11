@@ -1,0 +1,11 @@
+id,name,value,email,department
+1,John Doe,100,john@example.com,Engineering
+2,Jane Smith,200,jane@example.com,Sales
+3,Bob Johnson,150,bob@example.com,Marketing
+4,Alice Williams,0,alice@example.com,HR
+5,Charlie Brown,175,charlie@example.com,Engineering
+6,Diana Prince,225,diana@example.com,Sales
+7,Eve Adams,80,eve@example.com,Operations
+8,Frank Miller,300,frank@example.com,Engineering
+9,Grace Lee,120,grace@example.com,Finance
+10,Henry Davis,0,henry@example.com,HR
