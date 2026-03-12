@@ -1,0 +1,6 @@
+﻿user_id,purchase_amount,timestamp,category
+1001,250.50,2026-03-11T08:30:00Z,Electronics
+1002,125.00,2026-03-11T09:15:00Z,Books
+1003,500.75,2026-03-11T10:45:00Z,Electronics
+1004,75.25,2026-03-11T11:20:00Z,Clothing
+1005,300.00,2026-03-11T12:00:00Z,Home
